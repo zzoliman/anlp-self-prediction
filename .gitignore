@@ -1,0 +1,35 @@
+# Experiment outputs, logs, and tracking (large; not versioned)
+outputs/
+outputs_smoke/
+outputs_smoke_3b_v1/
+logs/
+wandb/
+
+# Binder et al. repository (clone separately; see README)
+introspection_self_prediction/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.pdf
+
+# Editor / local
+.vscode/
+*.code-workspace
+.env
+.DS_Store
+
+# Notes and paper source (kept local)
+md/
+paper/
